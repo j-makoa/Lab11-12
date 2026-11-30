@@ -1,6 +1,6 @@
 /*
  * jpegrw.h
- * CPE-2600 Lab 11 - Multiprocessing
+ * CPE-2600 Lab 12 - Multithreading
  * Date: 11/10/2026
  * Author: Jim Luzano-Belfield
  *

@@ -1,15 +1,15 @@
 # Makefile
 # Name: Jim Luzano-Belfield
-# Assignment: Lab 11 - Multiprocessing
-# Section: CPE-2600-111
+# Assignment: Lab 12 - Multithreading
+# Section: CPE-2600-<SECTION>
 #
 # Builds two programs:
-#   mandel       - renders one Mandelbrot image (provided program)
+#   mandel       - renders one Mandelbrot image, split across 1-20 pthreads
 #   mandelmovie  - forks children that run mandel to render movie frames
 
 CC=gcc
-CFLAGS=-c -Wall -g
-LDFLAGS=-ljpeg -lm
+CFLAGS=-c -Wall -g -pthread
+LDFLAGS=-ljpeg -lm -pthread
 
 MANDEL_SOURCES=mandel.c jpegrw.c
 MOVIE_SOURCES=mandelmovie.c
